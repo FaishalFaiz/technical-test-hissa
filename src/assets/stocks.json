@@ -1,0 +1,72 @@
+[
+    {
+        "id": 1,
+        "name": "Telkom Indonesia",
+        "code": "TLKM",
+        "price": 3850,
+        "change": 1.2
+    },
+    {
+        "id": 2,
+        "name": "Bank Syariah Indonesia",
+        "code": "BRIS",
+        "price": 2400,
+        "change": -0.5
+    },
+    {
+        "id": 3,
+        "name": "Indofood CBP",
+        "code": "ICBP",
+        "price": 10500,
+        "change": 2.1
+    },
+    {
+        "id": 4,
+        "name": "Kalbe Farma",
+        "code": "KLBF",
+        "price": 1480,
+        "change": -1.1
+    },
+    {
+        "id": 5,
+        "name": "Mitra Keluarga",
+        "code": "MIKA",
+        "price": 2800,
+        "change": 0.0
+    },
+    {
+        "id": 6,
+        "name": "Semen Indonesia",
+        "code": "SMGR",
+        "price": 5600,
+        "change": 0.8
+    },
+    {
+        "id": 7,
+        "name": "Adaro Energy",
+        "code": "ADRO",
+        "price": 2700,
+        "change": -2.3
+    },
+    {
+        "id": 8,
+        "name": "Charoen Pokphand",
+        "code": "CPIN",
+        "price": 5100,
+        "change": 1.5
+    },
+    {
+        "id": 9,
+        "name": "Bukalapak",
+        "code": "BUKA",
+        "price": 160,
+        "change": -3.2
+    },
+    {
+        "id": 10,
+        "name": "Unilever Indonesia",
+        "code": "UNVR",
+        "price": 2500,
+        "change": 0.4
+    }
+]
